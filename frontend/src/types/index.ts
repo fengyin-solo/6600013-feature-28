@@ -14,8 +14,11 @@ export interface DesignParams {
   height: number
 }
 
+export type ThemeTag = '明快' | '冷静' | '浓烈' | '柔和' | '自然' | '科技'
+
 export interface ColorTheme {
   id: string
   name: string
   colors: string[]
+  tags: ThemeTag[]
 }
